@@ -1,0 +1,166 @@
+{
+  "books": [
+    {
+      "id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "title": "habits",
+      "author": "james",
+      "genre": "self",
+      "total_pages": 320,
+      "added_at": "2025-11-04T15:13:35.482035",
+      "pages_read": 20,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "title": "GameOFthrones",
+      "author": "jonSnow",
+      "genre": "self",
+      "total_pages": 550,
+      "added_at": "2025-11-04T15:17:28.943300",
+      "pages_read": 349,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "29fe1231-9617-428d-ae6a-5847c8c1c001",
+      "title": "winteriscoming",
+      "author": "gameofthrones",
+      "genre": "snow",
+      "total_pages": 580,
+      "added_at": "2025-11-04T15:22:16.886010",
+      "pages_read": 38,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "title": "habits",
+      "author": "james",
+      "genre": "self",
+      "total_pages": 320,
+      "added_at": "2025-11-04T15:13:35.482035",
+      "pages_read": 20,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "title": "GameOFthrones",
+      "author": "jonSnow",
+      "genre": "self",
+      "total_pages": 550,
+      "added_at": "2025-11-04T15:17:28.943300",
+      "pages_read": 320,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "c896feb4-ec83-4f1f-be11-adfd45689de0",
+      "title": "NAGHME YAKH VA ATASH",
+      "author": "gameofthrones",
+      "genre": "winter",
+      "total_pages": 770,
+      "added_at": "2025-11-04T15:44:45.286918",
+      "pages_read": 0,
+      "rating": null,
+      "notes": null,
+      "status": "not started",
+      "type": "book"
+    },
+    {
+      "id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "title": "habits",
+      "author": "james",
+      "genre": "self",
+      "total_pages": 320,
+      "added_at": "2025-11-04T15:13:35.482035",
+      "pages_read": 20,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "title": "GameOFthrones",
+      "author": "jonSnow",
+      "genre": "self",
+      "total_pages": 550,
+      "added_at": "2025-11-04T15:17:28.943300",
+      "pages_read": 320,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    }
+  ],
+  "logs": [
+    {
+      "id": "c6f237c2-ce6f-4f5a-802e-169cbfbc5b21",
+      "book_id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "date": "2025-11-04T15:15:00.325913",
+      "pages": 20,
+      "note": "great chapter"
+    },
+    {
+      "id": "fea5565b-c309-4f5b-a28d-5153ade068f5",
+      "book_id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "date": "2025-11-04T15:18:25.353883",
+      "pages": 320,
+      "note": "Greatofalltime"
+    },
+    {
+      "id": "7a53d8ba-ac90-4560-9335-b947f47138c9",
+      "book_id": "29fe1231-9617-428d-ae6a-5847c8c1c001",
+      "date": "2025-11-04T15:22:47.345989",
+      "pages": 38,
+      "note": "goat"
+    },
+    {
+      "id": "c6f237c2-ce6f-4f5a-802e-169cbfbc5b21",
+      "book_id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "date": "2025-11-04T15:15:00.325913",
+      "pages": 20,
+      "note": "great chapter"
+    },
+    {
+      "id": "fea5565b-c309-4f5b-a28d-5153ade068f5",
+      "book_id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "date": "2025-11-04T15:18:25.353883",
+      "pages": 320,
+      "note": "Greatofalltime"
+    },
+    {
+      "id": "3a71e280-d5f8-4af6-9cdb-9296a04db83d",
+      "book_id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "date": "2025-11-04T15:45:30.956297",
+      "pages": 29,
+      "note": "not bad"
+    },
+    {
+      "id": "c6f237c2-ce6f-4f5a-802e-169cbfbc5b21",
+      "book_id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "date": "2025-11-04T15:15:00.325913",
+      "pages": 20,
+      "note": "great chapter"
+    },
+    {
+      "id": "fea5565b-c309-4f5b-a28d-5153ade068f5",
+      "book_id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "date": "2025-11-04T15:18:25.353883",
+      "pages": 320,
+      "note": "Greatofalltime"
+    }
+  ]
+}

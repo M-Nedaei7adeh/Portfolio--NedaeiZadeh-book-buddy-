@@ -1,0 +1,46 @@
+{
+  "books": [
+    {
+      "id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "title": "habits",
+      "author": "james",
+      "genre": "self",
+      "total_pages": 320,
+      "added_at": "2025-11-04T15:13:35.482035",
+      "pages_read": 20,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    },
+    {
+      "id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "title": "GameOFthrones",
+      "author": "jonSnow",
+      "genre": "self",
+      "total_pages": 550,
+      "added_at": "2025-11-04T15:17:28.943300",
+      "pages_read": 320,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    }
+  ],
+  "logs": [
+    {
+      "id": "c6f237c2-ce6f-4f5a-802e-169cbfbc5b21",
+      "book_id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "date": "2025-11-04T15:15:00.325913",
+      "pages": 20,
+      "note": "great chapter"
+    },
+    {
+      "id": "fea5565b-c309-4f5b-a28d-5153ade068f5",
+      "book_id": "ed265cbb-ad84-4025-9565-079a80003af7",
+      "date": "2025-11-04T15:18:25.353883",
+      "pages": 320,
+      "note": "Greatofalltime"
+    }
+  ]
+}

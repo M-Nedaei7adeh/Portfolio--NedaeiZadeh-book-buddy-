@@ -1,0 +1,71 @@
+2025-11-04 18:36:32,934 - INFO - [ACTION] add_book started
+2025-11-04 18:36:32,971 - INFO - DATA FILE NOT FOUND, INITIALIZING NEW DATA STORE!!!
+2025-11-04 18:43:35,482 - INFO - [ACTION] add_book started
+2025-11-04 18:43:35,487 - INFO - DATA FILE NOT FOUND, INITIALIZING NEW DATA STORE!!!
+2025-11-04 18:43:35,508 - INFO - Data saved to data.json!!
+2025-11-04 18:43:35,540 - INFO - Book 'habits' added.
+2025-11-04 18:43:35,558 - INFO - [ACTION] add_book finished
+2025-11-04 18:43:44,237 - INFO - [ACTION] list_books started
+2025-11-04 18:43:44,329 - INFO - [ACTION] list_books finished
+2025-11-04 18:45:00,111 - INFO - [ACTION] log_reading started
+2025-11-04 18:45:00,372 - INFO - Data saved to data.json!!
+2025-11-04 18:45:00,372 - INFO - Logged reading for 'habits': +20 pages
+2025-11-04 18:45:00,385 - INFO - [ACTION] log_reading finished
+2025-11-04 18:45:13,406 - INFO - [ACTION] list_books started
+2025-11-04 18:45:13,481 - INFO - [ACTION] list_books finished
+2025-11-04 18:46:14,462 - INFO - [ACTION] export_data started
+2025-11-04 18:46:14,462 - INFO - [ACTION] export_data finished
+2025-11-04 18:46:14,462 - INFO - Data exported to JSON: my_books.json
+2025-11-04 18:47:28,943 - INFO - [ACTION] add_book started
+2025-11-04 18:47:28,994 - INFO - Data saved to data.json!!
+2025-11-04 18:47:29,006 - INFO - Book 'GameOFthrones' added.
+2025-11-04 18:47:29,013 - INFO - [ACTION] add_book finished
+2025-11-04 18:47:31,231 - INFO - [ACTION] list_books started
+2025-11-04 18:47:31,322 - INFO - [ACTION] list_books finished
+2025-11-04 18:48:25,338 - INFO - [ACTION] log_reading started
+2025-11-04 18:48:25,392 - INFO - Data saved to data.json!!
+2025-11-04 18:48:25,396 - INFO - Logged reading for 'GameOFthrones': +320 pages
+2025-11-04 18:48:25,397 - INFO - [ACTION] log_reading finished
+2025-11-04 18:48:35,132 - INFO - [ACTION] list_books started
+2025-11-04 18:48:35,237 - INFO - [ACTION] list_books finished
+2025-11-04 18:50:22,492 - INFO - [ACTION] export_data started
+2025-11-04 18:50:22,492 - INFO - [ACTION] export_data finished
+2025-11-04 18:50:22,539 - INFO - Data exported to JSON: game.json
+2025-11-04 18:52:16,886 - INFO - [ACTION] add_book started
+2025-11-04 18:52:16,886 - INFO - Data saved to data.json!!
+2025-11-04 18:52:16,912 - INFO - Book 'winteriscoming' added.
+2025-11-04 18:52:16,935 - INFO - [ACTION] add_book finished
+2025-11-04 18:52:26,885 - INFO - [ACTION] list_books started
+2025-11-04 18:52:26,994 - INFO - [ACTION] list_books finished
+2025-11-04 18:52:47,345 - INFO - [ACTION] log_reading started
+2025-11-04 18:52:47,345 - INFO - Data saved to data.json!!
+2025-11-04 18:52:47,358 - INFO - Logged reading for 'winteriscoming': +38 pages
+2025-11-04 18:52:47,395 - INFO - [ACTION] log_reading finished
+2025-11-04 18:53:01,519 - INFO - [ACTION] list_books started
+2025-11-04 18:53:01,588 - INFO - [ACTION] list_books finished
+2025-11-04 18:53:34,009 - INFO - [ACTION] export_data started
+2025-11-04 18:53:34,024 - INFO - [ACTION] export_data finished
+2025-11-04 18:53:34,070 - INFO - Data exported to Pickle: got.pickle.pkl
+2025-11-04 19:09:43,299 - INFO - [ACTION] list_books started
+2025-11-04 19:09:43,301 - INFO - [ACTION] list_books finished
+2025-11-04 19:10:40,233 - INFO - [ACTION] export_data started
+2025-11-04 19:10:40,235 - INFO - [ACTION] export_data finished
+2025-11-04 19:10:56,885 - INFO - [ACTION] export_data started
+2025-11-04 19:10:56,887 - INFO - [ACTION] export_data finished
+2025-11-04 19:11:06,406 - INFO - Data saved to data.json!!
+2025-11-04 19:14:45,286 - INFO - [ACTION] add_book started
+2025-11-04 19:14:45,300 - INFO - Data saved to data.json!!
+2025-11-04 19:14:45,300 - INFO - Book 'NAGHME YAKH VA ATASH' added.
+2025-11-04 19:14:45,300 - INFO - [ACTION] add_book finished
+2025-11-04 19:14:52,109 - INFO - [ACTION] list_books started
+2025-11-04 19:14:52,211 - INFO - [ACTION] list_books finished
+2025-11-04 19:15:30,943 - INFO - [ACTION] log_reading started
+2025-11-04 19:15:30,960 - INFO - Data saved to data.json!!
+2025-11-04 19:15:30,981 - INFO - Logged reading for 'gameofthrones': +29 pages
+2025-11-04 19:15:31,008 - INFO - [ACTION] log_reading finished
+2025-11-04 19:15:46,054 - INFO - [ACTION] list_books started
+2025-11-04 19:15:46,408 - INFO - [ACTION] list_books finished
+2025-11-04 19:16:14,802 - INFO - [ACTION] export_data started
+2025-11-04 19:16:14,802 - INFO - [ACTION] export_data finished
+2025-11-04 19:16:14,802 - INFO - Data exported to Pickle: mybook.pickle.pkl
+2025-11-04 19:16:30,220 - INFO - Data saved to data.json!!

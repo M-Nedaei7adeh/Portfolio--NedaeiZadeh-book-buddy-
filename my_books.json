@@ -1,0 +1,26 @@
+{
+  "books": [
+    {
+      "id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "title": "habits",
+      "author": "james",
+      "genre": "self",
+      "total_pages": 320,
+      "added_at": "2025-11-04T15:13:35.482035",
+      "pages_read": 20,
+      "rating": null,
+      "notes": null,
+      "status": "reading",
+      "type": "book"
+    }
+  ],
+  "logs": [
+    {
+      "id": "c6f237c2-ce6f-4f5a-802e-169cbfbc5b21",
+      "book_id": "17f582eb-c610-4804-89b5-87e78fe40633",
+      "date": "2025-11-04T15:15:00.325913",
+      "pages": 20,
+      "note": "great chapter"
+    }
+  ]
+}
